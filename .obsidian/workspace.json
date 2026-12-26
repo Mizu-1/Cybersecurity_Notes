@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH/READMe.md",
+                "file": "Ethical - Hacking - Learning/README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "READMe"
+              "title": "README"
             }
           }
         ]
@@ -201,11 +201,12 @@
   },
   "active": "b5cde2a22ca8a8f2",
   "lastOpenFiles": [
+    "Ethical - Hacking - Learning.zip",
+    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH/READMe.md",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/2-Enumerating HTTP-HTTPS/READMe.md",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/1-Install Kioptrix Machine & Scan With Nmap/READMe.md",
-    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH/READMe.md",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/3-Enumerating SMB/READMe.md",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/3-Enumerating SMB",
@@ -229,7 +230,6 @@
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/2- Discovering Email Addresses/READMe.md",
     "Ethical - Hacking - Learning/README.md",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/3- SubDomains",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/2- Discovering Email Addresses",
     "Ethical - Hacking - Learning/3-Python/Projects/2- Building Product Budget Tool/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Projects/1- Building A Port Scanner/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Lessons/13-Sockets/READMe.md",
