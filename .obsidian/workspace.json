@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b5cde2a22ca8a8f2",
+            "id": "24adae4c1358b051",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ethical - Hacking - Learning/README.md",
+                "file": "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes/READMe.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "READMe"
             }
           }
         ]
@@ -199,8 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "29f93f23e6489cc6",
+  "active": "8d024ec924804948",
   "lastOpenFiles": [
+    "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/1-Researching Potential Vulnerabilities/READMe.md",
+    "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes/READMe.md",
+    "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes",
+    "Ethical - Hacking - Learning/README.md",
+    "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/1-Researching Potential Vulnerabilities",
     "Ethical - Hacking - Learning.zip",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH/READMe.md",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons",
@@ -223,20 +228,15 @@
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/6-Google Fu & Utilizing Social Media",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/5-Burp Suite/READMe.md",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/4-Identifying Website Technologies/READMe.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/5-Burp Suite",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/3- SubDomains/READMe.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/4-Identifying Website Technologies",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/1-Passive Recon Overview/READMe.md",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/2- Discovering Email Addresses/READMe.md",
-    "Ethical - Hacking - Learning/README.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/3- SubDomains",
     "Ethical - Hacking - Learning/3-Python/Projects/2- Building Product Budget Tool/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Projects/1- Building A Port Scanner/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Lessons/13-Sockets/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Lessons/16-Classes And Objects/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Lessons/15-Reading and Writing Files/READMe.md",
     "Ethical - Hacking - Learning/3-Python/Lessons/14-User Input - Building Calculator/READMe.md",
-    "Ethical - Hacking - Learning/3-Python/Lessons/11-Dictionaries/READMe.md",
     "Practical Help Desk/Tools/Screenshot 2026-09-24 232644.png",
     "بدون عنوان.canvas",
     "Untitled.canvas"
