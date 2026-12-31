@@ -8,12 +8,29 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a886dce577e79498",
+            "id": "997627cf53bdc069",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes/READMe.md",
+                "file": "Ethical - Hacking - Learning/7-Exploitation/Lessons/3-Gaining Root With Metasploit/READMe.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "READMe"
+            }
+          },
+          {
+            "id": "bdca202c34bb393e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ethical - Hacking - Learning/7-Exploitation/Lessons/4-Brute Force Attacks , CS & PS , Our Notes/READMe.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -24,7 +41,8 @@
               "title": "READMe"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,11 +217,32 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a886dce577e79498",
+  "active": "29f93f23e6489cc6",
   "lastOpenFiles": [
-    "Pasted image 20261229110152.png",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/3-Gaining Root With Metasploit/READMe.md",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/4-Brute Force Attacks , CS & PS , Our Notes/READMe.md",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/4-Brute Force Attacks , CS & PS , Our Notes",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/2-Staged Vs Non-Staged Payloads/READMe.md",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/3-Gaining Root With Metasploit",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/1-Reverse Shells Vs Bind Shells/READMe.md",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/2-Staged Vs Non-Staged Payloads",
+    "Practical Help Desk/Tools/Screenshot 2026-12-30 183843.png",
+    "Practical Help Desk/Tools/Screenshot 2026-12-30 183305.png",
+    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/03-Common Network Commands/README.md",
+    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/04-Starting And Stopping Services/README.md",
+    "Ethical - Hacking - Learning/2-Network/Lessons/3-OSI Model/READMe.md",
+    "Ethical - Hacking - Learning/2-Network/Lessons/2-Network Devices - Hub, Bridge, Switch, Router/READMe.md",
+    "Ethical - Hacking - Learning/2-Network/Lessons/1-Network Devices - Hosts, IP Addresses, Networks/READMe.md",
+    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/02-Networking-Basics/README.md",
+    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/01-Linux-Basics/README.md",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/3-Scanning With Nessus/README.md",
+    "Ethical - Hacking - Learning/3-Python/Projects/2- Building Product Budget Tool/READMe.md",
+    "Ethical - Hacking - Learning/3-Python/Projects/1- Building A Port Scanner/READMe.md",
+    "Practical Help Desk/Tools/Screenshot 2026-09-24 232644.png",
+    "Practical Help Desk/01-Course Introduction/READMe.md",
+    "Ethical - Hacking - Learning/7-Exploitation/Lessons/1-Reverse Shells Vs Bind Shells",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes/READMe.md",
+    "Pasted image 20261229110152.png",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/1-Researching Potential Vulnerabilities/READMe.md",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/3-Scanning With Nessus",
     "Ethical - Hacking - Learning/6-Vulnerability Assessment/Lessons/2-Organize Notes",
@@ -216,28 +255,10 @@
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/2-Enumerating HTTP-HTTPS/READMe.md",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/1-Install Kioptrix Machine & Scan With Nmap/READMe.md",
     "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/3-Enumerating SMB/READMe.md",
-    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/4-Enumerating SSH",
-    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/3-Enumerating SMB",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/6-Google Fu & Utilizing Social Media/READMe.md",
-    "Ethical - Hacking - Learning/2-Network/Lessons/3-OSI Model/READMe.md",
-    "Ethical - Hacking - Learning/2-Network/Lessons/2-Network Devices - Hub, Bridge, Switch, Router/READMe.md",
-    "Ethical - Hacking - Learning/2-Network/Lessons/1-Network Devices - Hosts, IP Addresses, Networks/READMe.md",
-    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/03-Common Network Commands/README.md",
-    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/04-Starting And Stopping Services/README.md",
     "Ethical - Hacking - Learning/1-Fundamentals/Lessons/05-Installing and Updating Tools/README.md",
-    "Ethical - Hacking - Learning/1-Fundamentals/Lessons/02-Networking-Basics/README.md",
-    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/2-Enumerating HTTP-HTTPS",
-    "Ethical - Hacking - Learning/5-Scanning & Enumeration/Lessons/1-Install Kioptrix Machine & Scan With Nmap",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/5-Burp Suite/READMe.md",
     "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/4-Identifying Website Technologies/READMe.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/3- SubDomains/READMe.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/1-Passive Recon Overview/READMe.md",
-    "Ethical - Hacking - Learning/4-Ethical Hacking Fundamentals/Lessons/2- Discovering Email Addresses/READMe.md",
-    "Ethical - Hacking - Learning/3-Python/Projects/2- Building Product Budget Tool/READMe.md",
-    "Ethical - Hacking - Learning/3-Python/Projects/1- Building A Port Scanner/READMe.md",
-    "Ethical - Hacking - Learning/3-Python/Lessons/13-Sockets/READMe.md",
-    "Ethical - Hacking - Learning/3-Python/Lessons/16-Classes And Objects/READMe.md",
-    "Practical Help Desk/Tools/Screenshot 2026-09-24 232644.png",
     "بدون عنوان.canvas",
     "Untitled.canvas"
   ]
